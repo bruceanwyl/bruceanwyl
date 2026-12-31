@@ -14,26 +14,53 @@ Available for software architecture, senior development and contract work. Fully
 
 ## Selected projects
 
-<table>
+### [Short Stays](https://github.com/bruceanwyl/short-stays-showcase)
+
+**Accommodation reservation and inventory engine** · Laravel / MariaDB / Next.js / React / shadcn/ui
+
+A synthetic two-hotel demo based on my previous accommodation architecture. The reusable React booking widget supports click-and-drag date selection, nightly rates and availability, and minimum and maximum stay rules. Behind it, the Laravel engine handles shared physical inventory, transactional booking holds, effective-dated rates, versioned cancellation policies and property-scoped access.
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/bruceanwyl/short-stays-showcase"><img src="https://raw.githubusercontent.com/bruceanwyl/short-stays-showcase/b0fc3a38dec60c7022808efca436c01f0fe38d8c/docs/screenshots/inventory.png" alt="Short Stays shared physical inventory calendar" width="100%"></a>
-<h3><a href="https://github.com/bruceanwyl/short-stays-showcase">Short Stays</a></h3>
-<b>Accommodation reservation and inventory engine</b><br>
-Laravel · MariaDB · Next.js · React · shadcn/ui
-<p>Shared inventory, transactional booking holds, effective-dated rates, versioned cancellation policies and property-scoped access. A synthetic two-hotel demo based on my previous accommodation architecture.</p>
-<p><a href="https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/backend/tests/Integration/ConcurrencyTest.php#L46-L93">Last-slot contention test</a> · <a href="https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/backend/tests/Feature/PropertyAccessTest.php#L10-L39">Property isolation test</a></p>
+<a href="https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/docs/screenshots/storefront.png"><img src="https://raw.githubusercontent.com/bruceanwyl/short-stays-showcase/b0fc3a38dec60c7022808efca436c01f0fe38d8c/docs/screenshots/storefront.png" alt="Guest product page with a booking date range selected, January 12 to 16" width="100%"></a>
+<br><b>Guest storefront · React booking widget</b><br>
+Selected date range, nightly prices and availability. Click the image for full size.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/bruceanwyl/barcode_painter"><img src="https://raw.githubusercontent.com/bruceanwyl/barcode_painter/fe6f528bd984e408f1dfa1d28cb8e7d921fd6883/docs/screenshots/workbench.png" alt="Barcode Painter interactive desktop workbench" width="100%"></a>
-<h3><a href="https://github.com/bruceanwyl/barcode_painter">Barcode Painter</a></h3>
-<b>Object-oriented barcode rendering library</b><br>
-Flutter · Dart
-<p>Seven linear barcode formats, configurable canvas and rendering, and an interactive responsive workbench for desktop and mobile. Includes regression tests and independent decoding verification.</p>
-<p><a href="https://github.com/bruceanwyl/barcode_painter/blob/master/docs/screenshots/workbench-mobile.png">Mobile workbench</a> · <a href="https://github.com/bruceanwyl/barcode_painter/blob/master/docs/verification.md">Verification</a></p>
+<a href="https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/docs/screenshots/inventory.png"><img src="https://raw.githubusercontent.com/bruceanwyl/short-stays-showcase/b0fc3a38dec60c7022808efca436c01f0fe38d8c/docs/screenshots/inventory.png" alt="Admin reservation calendar showing shared physical inventory interactions" width="100%"></a>
+<br><b>Admin booking desk · reservation calendar</b><br>
+Physical inventory, direct bookings and shared-pool restrictions. Click the image for full size.
 </td>
 </tr>
 </table>
+
+[Last-slot contention test](https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/backend/tests/Integration/ConcurrencyTest.php#L46-L93) · [Property isolation test](https://github.com/bruceanwyl/short-stays-showcase/blob/b0fc3a38dec60c7022808efca436c01f0fe38d8c/backend/tests/Feature/PropertyAccessTest.php#L10-L39)
+
+---
+
+### [Barcode Painter](https://github.com/bruceanwyl/barcode_painter)
+
+**Object-oriented barcode rendering library** · Flutter / Dart
+
+Seven linear barcode formats, configurable canvas and rendering, and an interactive responsive workbench for desktop and mobile. Includes regression tests and independent decoding verification.
+
+<table width="100%">
+<tr>
+<td width="70%" valign="top">
+<a href="https://github.com/bruceanwyl/barcode_painter/blob/fe6f528bd984e408f1dfa1d28cb8e7d921fd6883/docs/screenshots/workbench.png"><img src="https://raw.githubusercontent.com/bruceanwyl/barcode_painter/fe6f528bd984e408f1dfa1d28cb8e7d921fd6883/docs/screenshots/workbench.png" alt="Barcode Painter interactive desktop workbench with configuration panel" width="100%"></a>
+<br><b>Desktop workbench</b>
+</td>
+<td width="30%" valign="top">
+<a href="https://github.com/bruceanwyl/barcode_painter/blob/fe6f528bd984e408f1dfa1d28cb8e7d921fd6883/docs/screenshots/workbench-mobile.png"><img src="https://raw.githubusercontent.com/bruceanwyl/barcode_painter/fe6f528bd984e408f1dfa1d28cb8e7d921fd6883/docs/screenshots/workbench-mobile.png" alt="Barcode Painter mobile workbench with fixed preview and scrolling controls" width="100%"></a>
+<br><b>Mobile workbench</b>
+</td>
+</tr>
+</table>
+
+[Technical verification](https://github.com/bruceanwyl/barcode_painter/blob/master/docs/verification.md)
+
+---
 
 ### [Worker Framework](https://github.com/bruceanwyl/worker-framework-demo)
 
@@ -43,7 +70,9 @@ A modern reconstruction of my earlier configurable worker architecture. Two impl
 
 **Evidence:** a ten-file demonstration produced four distinct JSON outputs, two duplicate claims and four quarantined inputs. The combined worker and state-machine solution passes 28 tests.
 
-[Architecture](https://github.com/bruceanwyl/worker-framework-demo#architecture) · [Operations report](https://github.com/bruceanwyl/worker-framework-demo/blob/main/docs/demo-snapshot.html) · [Verification](https://github.com/bruceanwyl/worker-framework-demo/blob/main/docs/verification.md)
+[Architecture](https://github.com/bruceanwyl/worker-framework-demo#architecture) · [Restart evidence](https://github.com/bruceanwyl/worker-framework-demo/blob/main/docs/verification.md#end-to-end-restart) · [Download dashboard snapshot (HTML; open locally)](https://github.com/bruceanwyl/worker-framework-demo/blob/main/docs/demo-snapshot.html)
+
+---
 
 ### [Finite State Machine](https://github.com/bruceanwyl/worker-framework-demo/tree/main/src/FiniteStateMachine)
 
