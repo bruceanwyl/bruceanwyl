@@ -66,6 +66,7 @@ flowchart LR
 
 - **Moztopia Notifications:** [category-specific delivery preferences and Android channels](https://github.com/moztopia/moztopia-notifications/commit/7770b72b64bb544a407bf4571a712b5f943333c8); [MariaDB / MySQL index-name compatibility fix and regression test](https://github.com/moztopia/moztopia-notifications/pull/17) (merged).
 - **barcode.flutter:** [colour and layout improvements](https://github.com/bigship/barcode.flutter/pull/16) (upstream contribution, not merged).
+- **[intl_phone_number_input](https://github.com/bruceanwyl/intl_phone_number_input):** Adapted an existing Flutter phone-number control for a client website, exposing its [country selector](https://github.com/bruceanwyl/intl_phone_number_input/commit/8e4b1716eaab973dd9b220e9bdd2e5ba06e80ce9) and [country model and provider](https://github.com/bruceanwyl/intl_phone_number_input/commit/e645236065f87dbf1b6a5c65795bb1e7a79bf83e) for custom integration and [preserving the supplied initial phone number](https://github.com/bruceanwyl/intl_phone_number_input/commit/5b2d3a529356d9c952696fd8c63e218aff473b2b). Changes retained in my fork; not submitted upstream.
 
 ## How I work
 
