@@ -66,7 +66,7 @@ Seven linear barcode formats, configurable canvas and rendering, and an interact
 
 **Configurable, recoverable background processing** · .NET 10 / C# / Docker
 
-A modern reconstruction of my earlier configurable worker architecture. Two implementations of the same interface run independently through a shared pipeline, with atomic claims, persistent retry state, duplicate prevention, quarantine and restart recovery. The dashboard shows actual state transitions and durable job history.
+A configurable .NET 10 runtime for reliable background file processing. Two implementations of the same interface run independently through a shared pipeline, with atomic claims, persistent retry state, duplicate prevention, quarantine and restart recovery. The dashboard shows actual state transitions and durable job history.
 
 **Evidence:** a ten-file demonstration produced four distinct JSON outputs, two duplicate claims and four quarantined inputs. The combined worker and state-machine solution passes 28 tests.
 
@@ -99,5 +99,5 @@ flowchart LR
 
 ## How I work
 
-I favour clearly defined domain models, modular interfaces, explicit business rules and reproducible tests. I use AI-assisted development as part of my workflow, with architectural direction, review and validation remaining essential. The modern reservation and worker showcases reconstruct earlier designs using synthetic data; their documentation and tests show the implementation and its limitations.
+I favour clearly defined domain models, modular interfaces, explicit business rules and reproducible tests. I use AI-assisted development as part of my workflow, with architectural direction, review and validation remaining essential. The reservation and worker demonstrations use synthetic data, reproducible tests and documented implementation boundaries.
 
